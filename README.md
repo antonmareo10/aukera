@@ -9,6 +9,8 @@ Prototipo de la idea Aukera, presentada a los Premios Open Data Euskadi 2026 (mo
 - cuántas solicitudes piden ese municipio y su perfil (régimen, empadronamiento, género, cupo y tamaño de la unidad de convivencia);
 - las promociones de Etxebide del municipio y las que figuran sin terminar a menos de 10 km, con un mapa esquemático.
 
+Web: **https://aukera-prototipo.vercel.app**
+
 En euskera y en castellano, en móvil y en ordenador, sin registro ni cookies. No es un servicio oficial.
 
 ## Datos

@@ -1,0 +1,8 @@
+.github
+scripts
+tests
+package.json
+README.md
+.vercel
+node_modules
+*.log

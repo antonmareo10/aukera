@@ -1,0 +1,13 @@
+{
+  "name": "aukera-prototipo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototipoa / Prototipo: zer aukera duzu etxebizitza babestu bat lortzeko, udalerriz udalerri",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "datos": "python scripts/datos.py"
+  },
+  "engines": { "node": ">=22" }
+}

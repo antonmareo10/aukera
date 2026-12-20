@@ -53,7 +53,7 @@ export const TEXTOS = {
     col_value: 'Balioa',
     vpo: 'Babes ofizialeko etxebizitzak azken bost urteetan (Udalmap, {y}): {a} adjudikatuta eta {b} amaituta 1.000 biztanleko. Euskadin: {ea} eta {eb}.',
 
-    dem_title: 'Nork eskatzen du udalerri hau',
+    dem_title: 'Nork eskatzen duen udalerri hau',
     dem_intro: 'Etxebiden inskribatutako eskaerak, {d}. Iturriaren arabera, udal-mailan metatutako datuak dira: udalerri guztien baturak ez du Euskadiko guztizkoa ematen.',
     dem_none: 'Etxebizitzaren Euskal Behatokiak ez du udalerri honen zifrarik argitaratzen: datuak babesteko, ez ditu ematen 5etik beherako balioak, ezta balio horiek dituzten guztizkoak ere.',
     dem_missing: 'Etxebizitzaren Euskal Behatokiaren txostenean ez dago udalerri hau.',
@@ -99,7 +99,7 @@ export const TEXTOS = {
 
     about_title: 'Prototipo honi buruz',
     about: 'Aukera ideiaren prototipoa da, Open Data Euskadi 2026 sarietara (Ideiak modalitatea) aurkeztua. Udalerri bakoitzeko kontsulta erakusten du; EHAAko abisuak eta beste bideen gida ez daude eginda.',
-    privacy: 'Ez dugu cookierik erabiltzen eta ez dugu zure daturik eskatzen edo gordetzen. Datu agregatu eta publikoekin bakarrik lan egiten du.',
+    privacy: 'Ez dugu cookierik erabiltzen eta ez dugu zure daturik eskatzen, ezta gordetzen ere. Prototipoak datu agregatu eta publikoekin bakarrik lan egiten du.',
     a11y: 'Irisgarritasuna: teklatuarekin eta pantaila-irakurgailuekin erabiltzeko diseinatua (WCAG 2.2, AA maila). Grafiko bakoitzak bere datu-taula du.',
     src_title: 'Datu-iturriak',
     src_download: 'Datuak {d} deskargatu ziren.',
@@ -212,7 +212,7 @@ export const TEXTOS = {
 
     about_title: 'Sobre este prototipo',
     about: 'Es el prototipo de la idea Aukera, presentada a los Premios Open Data Euskadi 2026 (modalidad Ideas). Enseña la consulta por municipio; los avisos del BOPV y la guía de otras vías no están hechos.',
-    privacy: 'No usamos cookies y no pedimos ni guardamos ningún dato tuyo. Solo trabaja con datos agregados y públicos.',
+    privacy: 'No usamos cookies y no pedimos ni guardamos ningún dato tuyo. El prototipo solo trabaja con datos agregados y públicos.',
     a11y: 'Accesibilidad: diseñado para usarse con teclado y lector de pantalla (WCAG 2.2, nivel AA). Cada gráfico tiene su tabla de datos.',
     src_title: 'Fuentes de los datos',
     src_download: 'Los datos se descargaron el {d}.',
